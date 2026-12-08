@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main>
+    <h1>Task Manager</h1>
+    <p id="message" role="alert"></p>
+
+    <form id="auth">
+      <input name="email" type="email" placeholder="Email" required>
+      <input name="password" type="password" placeholder="Password (8+ characters)" minlength="8" required>
+      <button value="login">Log in</button>
+      <button value="register">Create account</button>
+    </form>
+
+    <section id="board" hidden>
+      <form id="new-task">
+        <input name="title" placeholder="New task" maxlength="200" required>
+        <button>Add</button>
+      </form>
+      <ul id="tasks"></ul>
+      <button id="logout">Log out</button>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
